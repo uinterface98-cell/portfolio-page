@@ -1,0 +1,403 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>UserInterface | Premium Web Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Hanken+Grotesk:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body-md overflow-x-hidden">
+<main class="relative">
+<!-- Hero Section (matches reference layout) -->
+<section class="gz-hero relative">
+<!-- Utility Bar -->
+<div class="gz-utility flex justify-between items-center px-margin-mobile md:px-margin-desktop py-2 text-[10px] md:text-[11px] font-semibold tracking-[0.18em] uppercase">
+<span>Available for new projects &mdash; booking 2026</span>
+<span class="hidden sm:flex gap-4">
+<a class="hover:opacity-70 transition-opacity" href="#">GitHub</a>
+<span class="opacity-40">|</span>
+<a class="hover:opacity-70 transition-opacity" href="https://calendly.com/uinterface98/30min">Book a Call</a>
+<span class="opacity-40">|</span>
+<a class="hover:opacity-70 transition-opacity" href="#">Help</a>
+</span>
+</div>                     
+<!-- Nav -->                                   
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20">
+<div class="hidden md:flex gap-8 items-center text-xs font-bold uppercase tracking-[0.14em]">
+<a class="hover:opacity-60 transition-opacity" href="#pricing">Services</a>
+<a class="hover:opacity-60 transition-opacity" href="#demos">Demos</a>
+</div>
+<div class="font-headline-md text-base sm:text-lg md:text-2xl font-black tracking-[-0.02em] uppercase whitespace-nowrap">Development Services</div>
+<div class="flex items-center gap-5 md:gap-6 text-xs font-bold uppercase tracking-[0.1em]">
+<a class="hidden lg:flex items-center gap-1.5 hover:opacity-60 transition-opacity" href="mailto:uinterface98@gmail.com" data-contact-trigger>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>Message Me
+                </a>
+<a class="hidden lg:flex items-center gap-1.5 hover:opacity-60 transition-opacity" href="https://wa.me/420721737673" rel="noopener" target="_blank" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .102 5.36.1 11.943c0 2.105.549 4.16 1.595 5.984L0 24l6.223-1.632a11.9 11.9 0 005.822 1.482h.005c6.581 0 11.943-5.36 11.946-11.943a11.87 11.87 0 00-3.476-8.458"/></svg>WhatsApp
+</a>
+<a class="gz-btn-primary flex items-center gap-1.5 px-5 py-2.5 transition-colors duration-300" href="https://calendly.com/uinterface98/30min" aria-label="Book a call">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span><span class="hidden lg:inline">Book a Call</span>
+</a>
+</div>
+</nav>
+<!-- Hero Body -->
+<div class="relative h-[560px] md:h-[760px] px-margin-mobile md:px-margin-desktop overflow-hidden">
+<h1 class="sr-only">UserInterface</h1>
+<div class="gz-wordmark" aria-hidden="true">
+<canvas class="gz-wordmark-canvas" id="heroParticleCanvas"></canvas>
+</div>
+<div class="absolute top-4 left-5 md:top-8 md:left-16 gz-eyebrow max-w-[233px]">Design that moves with your brand.</div>
+<div class="absolute top-4 right-5 md:top-8 md:right-16 gz-corner max-w-[190px]">New Portfolio 2026</div>
+<div class="absolute bottom-8 left-5 md:left-16 flex items-center gap-6 z-10">
+<a class="gz-btn-primary inline-block font-label-sm px-8 md:px-10 py-4 md:py-5 tracking-[0.2em] uppercase text-xs font-bold transition-colors duration-300" href="https://calendly.com/uinterface98/30min">Book Now</a>
+<a class="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.14em] border-b-2 border-current pb-0.5 hover:opacity-60 transition-opacity" href="#demos">Explore Work</a>
+<a class="inline-flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-full border border-on-background/40 text-on-background hover:bg-on-background hover:text-background transition-colors duration-300" href="mailto:uinterface98@gmail.com" aria-label="Email uinterface98@gmail.com">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Identity / Divider -->
+<div class="px-margin-mobile md:px-margin-desktop py-12">
+<div class="tabular-divider"></div>
+</div>
+<!-- Live Demos Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop" id="demos">
+<div class="mb-16">
+<span class="font-label-sm text-secondary uppercase tracking-widest block mb-4">Portfolio</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Live Demos</h2>
+</div>
+<div class="flex flex-col">
+<a class="demo-link group py-12 tabular-divider flex justify-between items-center hover:bg-surface-container-low transition-colors duration-300" data-preview="assets/images/preview-brightsmile.webp" href="https://dental-service-userinterface.netlify.app" rel="noopener" target="_blank">
+<div class="flex items-baseline gap-8">
+<span class="font-label-sm text-outline">01</span>
+<h3 class="font-headline-md text-headline-md text-on-background">BrightSmile</h3>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" aria-hidden="true">arrow_outward</span>
+</a>
+<a class="demo-link group py-12 tabular-divider flex justify-between items-center hover:bg-surface-container-low transition-colors duration-300" data-preview="assets/images/preview-vitalsense.webp" href="https://health-care-userinterface.netlify.app" rel="noopener" target="_blank">
+<div class="flex items-baseline gap-8">
+<span class="font-label-sm text-outline">02</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Calaseed</h3>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" aria-hidden="true">arrow_outward</span>
+</a>
+<a class="demo-link group py-12 tabular-divider flex justify-between items-center hover:bg-surface-container-low transition-colors duration-300" data-preview="assets/images/preview-la-cave.webp" href="https://restaurant-userinterface.netlify.app" rel="noopener" target="_blank">
+<div class="flex items-baseline gap-8">
+<span class="font-label-sm text-outline">03</span>
+<h3 class="font-headline-md text-headline-md text-on-background">KRAVIN</h3>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" aria-hidden="true">arrow_outward</span>
+</a>
+<a class="demo-link group py-12 tabular-divider flex justify-between items-center hover:bg-surface-container-low transition-colors duration-300" data-preview="assets/images/preview-linguistiq.webp" href="https://language-school-userinterface.netlify.app" rel="noopener" target="_blank">
+<div class="flex items-baseline gap-8">
+<span class="font-label-sm text-outline">04</span>
+<h3 class="font-headline-md text-headline-md text-on-background">LinguistIQ</h3>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" aria-hidden="true">arrow_outward</span>
+</a>
+<a class="demo-link group py-12 tabular-divider flex justify-between items-center hover:bg-surface-container-low transition-colors duration-300" data-preview="assets/images/preview-terra-ritual.webp" href="https://beauty-spa-userinterface.netlify.app" rel="noopener" target="_blank">
+<div class="flex items-baseline gap-8">
+<span class="font-label-sm text-outline">05</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Botanical Willeres</h3>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" aria-hidden="true">arrow_outward</span>
+</a>
+</div>
+</section>
+<div class="gz-demo-preview" id="demoPreview"><img alt="" id="demoPreviewImg" src=""/></div>
+<!-- Process Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop" id="process">
+<div class="w-full max-w-[1650px] mx-auto mt-19">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4 md:gap-6 mb-[30px]" >
+<div class="flex-[2] min-w-0">
+<span class="font-label-sm text-secondary uppercase tracking-widest block z-10 mb-4 md:mb-12">Our Process</span>
+<h2 class="font-headline-lg font-bold tracking-tight text-[32px] leading-[1.15] sm:text-[36px] md:text-[42px] md:leading-[3.05] text-on-background z-10 md:absolute"><span style="display:inline-block; margin-bottom:9px;">We Don't Just Build Websites</span>.<br>We Walk With You.</h2>
+
+</div>
+<div class="flex-1 min-w-0 md:max-w-md md:mt-1">
+<p class="font-body-md text-sm leading-relaxed text-on-surface-variant mt-2 md:mt-9 z-10 md:absolute">We do it differently. This isn't a transaction. It's a partnership.</p>
+</div>
+</div>
+<div class="min-h-[520px] md:min-h-[750px] relative overflow-hidden flex flex-col">
+<img alt="Macro shot of liquid metal textures in the Obsidian Chrome palette" class="absolute inset-0 w-full h-full object-cover opacity-70" width="413" height="512" loading="lazy" src="assets/images/liquid-metal-texture.webp">
+<div class="gz-process-vignette absolute inset-0"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-background/10"></div>
+<div class="relative z-10 flex flex-1 flex-col p-6 md:p-12">
+<div class="mt-auto">
+<div class="gz-carousel mb-8">
+<div class="gz-carousel-viewport">
+<div class="gz-carousel-track flex flex-nowrap gap-4" id="processTrack">
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:0ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">01</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">call</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">You Reach Out, We Pick Up</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Within 24 hours. We listen first, talk second.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:120ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">02</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">forum</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">We Sit Down Together</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">We learn your business inside and out.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:240ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">03</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">description</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">You Get a Clear Plan</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Scope, timeline, price. No surprises.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:360ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">04</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">travel_explore</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">We Do Our Homework</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">We research your market and audience.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:480ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">05</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">palette</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">Your Vision Comes to Life</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Live walkthrough of every design decision.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:600ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">06</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">sync</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">Your Feedback Matters</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">One focused round, done right.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:720ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">07</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">settings</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">Never Left Wondering</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Weekly updates. Zero silence.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:840ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">08</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">task_alt</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">You See the Full Picture</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Full site walkthrough, page by page.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:960ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">09</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">rocket_launch</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">We Launch Together</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Exact date. Zero stress. You celebrate.</p>
+</div>
+</div>
+<div class="gz-roadmap-item gz-window relative w-[190px] shrink-0 text-left sm:w-[210px]" style="animation-delay:1080ms">
+<div class="gz-window-bar flex items-center justify-end">
+<span class="font-label-sm text-[10px] text-outline tracking-widest">10</span>
+</div>
+<div class="gz-window-body">
+<div class="gz-window-icon"><span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">monitoring</span></div>
+<h3 class="font-headline-md text-base font-medium leading-snug text-on-background">30-Day Check-In</h3>
+<p class="font-body-md text-sm leading-snug text-on-surface-variant mt-1">Just to ask how it's going. No pitch.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="gz-carousel-controls">
+<button class="gz-carousel-btn" id="processPrev" type="button" aria-label="Previous step"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span></button>
+<div class="gz-carousel-scrubber" id="processScrubber">
+<div class="gz-carousel-scrubber-track" id="processScrubberTrack">
+<div class="gz-carousel-scrubber-fill" id="processScrubberFill"></div>
+<div class="gz-carousel-scrubber-thumb" id="processScrubberThumb"></div>
+</div>
+</div>
+<button class="gz-carousel-btn" id="processNext" type="button" aria-label="Next step"><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+</div>
+<p class="gz-carousel-caption font-label-sm text-outline text-center uppercase tracking-[0.2em]">Move to See All Steps</p>
+</div>
+<a class=" mt-9 inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.14em] text-on-background border-b-2 border-current pb-0.5 hover:text-secondary transition-colors" href="https://calendly.com/uinterface98/30min">Ready to start? Let's talk</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-lowest py-40" id="pricing">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 mb-12">
+<span class="font-label-sm text-secondary uppercase tracking-widest block mb-4">Investment</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-8">Packages</h2>
+<p class="font-body-md text-on-surface-variant">Transparent pricing for world-class development. Choose the scale that fits your vision.</p>
+<span class="font-label-sm text-outline uppercase tracking-widest text-[11px] block mt-10 mb-4">What We Build</span>
+<div class="flex flex-wrap gap-2">
+<span class="border border-outline-variant rounded-full px-4 py-2 font-label-sm text-[11px] text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors">Marketplace / E-Commerce</span>
+<span class="border border-outline-variant rounded-full px-4 py-2 font-label-sm text-[11px] text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors">Portfolio Website</span>
+<span class="border border-outline-variant rounded-full px-4 py-2 font-label-sm text-[11px] text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors">Analytics / Statistics Dashboard</span>
+<span class="border border-outline-variant rounded-full px-4 py-2 font-label-sm text-[11px] text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors">Business Template / Landing Page</span>
+<span class="border border-outline-variant rounded-full px-4 py-2 font-label-sm text-[11px] text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors">Web App / SaaS Platform</span>
+</div>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<!-- Standard Package -->
+<div class="obsidian-border p-12 flex flex-col justify-between hover:border-secondary transition-colors duration-500 bg-background bg-surface-container">
+<div>
+<span class="font-label-sm text-secondary tracking-widest block mb-6">STANDARD</span>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Custom Design
+                                </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Responsive Layout
+                                </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Performance Optimization
+                                </li>
+</ul>
+</div>
+<div class="flex flex-col gap-3">
+<a class="w-full text-center py-4 bg-transparent obsidian-border font-label-sm text-on-background hover:bg-on-background hover:text-background transition-all" href="https://calendly.com/uinterface98/30min">START PROJECT</a>
+</div>
+</div>
+<!-- Enterprise Package -->
+<div class="accent-border p-12 flex flex-col justify-between hover:bg-surface-container-low transition-colors duration-500 bg-background relative overflow-hidden bg-surface-container-high">
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary px-4 py-1 font-label-sm">BEST VALUE</div>
+<div>
+<span class="font-label-sm text-secondary tracking-widest block mb-6">ENTERPRISE</span>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Advanced Architecture
+                                </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Scalable Infrastructure
+                                </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Priority Support
+                                </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">check</span> Custom Integrations
+                                </li>
+</ul>
+</div>
+<div class="flex flex-col gap-3">
+<a class="w-full text-center py-4 bg-on-background text-background font-label-sm hover:bg-secondary transition-all hover:opacity-90" href="https://calendly.com/uinterface98/30min">BOOK A CALL</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Area -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop text-center border-t border-outline-variant">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-12">Ready to Scale?</h2>
+<a class="inline-flex items-center gap-6 group" href="https://calendly.com/uinterface98/30min">
+<span class="font-display-xl text-headline-lg md:text-[80px] text-on-background group-hover:text-secondary transition-colors">Let's Talk</span>
+<span class="material-symbols-outlined text-[64px] text-secondary group-hover:translate-x-4 transition-transform duration-300">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter border-t border-outline-variant bg-background">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md font-bold text-on-background">UserInterface</div>
+<p class="font-body-md text-on-surface-variant max-w-xs">Premium web solutions for the technically sophisticated.</p>
+<div class="flex flex-col gap-2 mt-2">
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-on-background transition-colors duration-200 font-body-md text-sm" href="mailto:uinterface98@gmail.com">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">mail</span>uinterface98@gmail.com
+</a>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-on-background transition-colors duration-200 font-body-md text-sm" href="https://wa.me/420721737673" rel="noopener" target="_blank">
+<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .102 5.36.1 11.943c0 2.105.549 4.16 1.595 5.984L0 24l6.223-1.632a11.9 11.9 0 005.822 1.482h.005c6.581 0 11.943-5.36 11.946-11.943a11.87 11.87 0 00-3.476-8.458"/></svg>+420 721 737 673
+</a>
+</div>
+</div>
+<div class="flex flex-col md:items-end gap-6">
+<nav class="flex flex-wrap gap-x-6 gap-y-3 sm:gap-8">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200 font-body-md" href="mailto:uinterface98@gmail.com" data-contact-trigger>Message Me</a>
+<a class="flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface transition-colors duration-200 font-body-md" href="https://wa.me/420721737673" rel="noopener" target="_blank">
+<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .102 5.36.1 11.943c0 2.105.549 4.16 1.595 5.984L0 24l6.223-1.632a11.9 11.9 0 005.822 1.482h.005c6.581 0 11.943-5.36 11.946-11.943a11.87 11.87 0 00-3.476-8.458"/></svg>WhatsApp
+</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200 font-body-md" href="privacy.html">Privacy</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200 font-body-md" href="terms.html">Terms</a>
+</nav>
+<div class="text-on-surface-variant font-body-md opacity-60">
+                © 2026 UserInterface. All rights reserved.
+            </div>
+</div>
+</footer>
+<!-- Contact Modal -->
+<div class="gz-modal-overlay" id="contactOverlay">
+<div class="gz-modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+<button class="gz-modal-close" id="contactClose" type="button" aria-label="Close contact form">
+<span class="material-symbols-outlined" aria-hidden="true">close</span>
+</button>
+<span class="font-label-sm text-secondary uppercase tracking-widest block mb-3">Get in Touch</span>
+<h2 id="contactModalTitle" class="font-headline-lg text-headline-md text-on-background mb-8">Tell Us About Your Project</h2>
+<form class="flex flex-col gap-5" id="contactForm">
+<input type="hidden" name="access_key" value="bf234b15-ff5b-4c13-80f7-f784bd46e76b">
+<input type="checkbox" name="botcheck" class="gz-hp-field" tabindex="-1" autocomplete="off">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-outline uppercase tracking-widest text-[11px]" for="contactEmail">Your Email</label>
+<input class="gz-modal-input" type="email" id="contactEmail" name="email" placeholder="you@company.com" required>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-outline uppercase tracking-widest text-[11px]" for="contactType">What Do You Need?</label>
+<select class="gz-modal-input" id="contactType" name="type" required>
+<option value="" disabled selected>Select a project type</option>
+<option value="Marketplace / E-Commerce">Marketplace / E-Commerce</option>
+<option value="Portfolio Website">Portfolio Website</option>
+<option value="Analytics / Statistics Dashboard">Analytics / Statistics Dashboard</option>
+<option value="Business Template / Landing Page">Business Template / Landing Page</option>
+<option value="Web App / SaaS Platform">Web App / SaaS Platform</option>
+<option value="Other">Other</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-outline uppercase tracking-widest text-[11px]" for="contactMessage">Your Question</label>
+<textarea class="gz-modal-input" id="contactMessage" name="message" rows="4" placeholder="Tell us a bit about what you're looking for..." required></textarea>
+</div>
+<p class="gz-contact-error hidden" id="contactErrorMsg">Something went wrong &mdash; please try again or email us directly.</p>
+<button class="gz-btn-primary w-full text-center py-4 font-label-sm tracking-[0.2em] uppercase text-xs font-bold transition-colors duration-300" type="submit" id="contactSubmitBtn">Send Message</button>
+</form>
+<div class="gz-contact-success hidden" id="contactSuccess">
+<div class="gz-contact-success-icon">
+<span class="material-symbols-outlined" aria-hidden="true">check</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Message Sent</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Thanks for reaching out &mdash; we'll reply to your email shortly.</p>
+<button class="gz-modal-input w-full py-3 text-center cursor-pointer hover:border-secondary transition-colors" type="button" id="contactSendAnother">Send Another Message</button>
+</div>
+</div>
+</div>
+<script src="js/hero-particles.js" defer></script>
+<script src="js/main.js" defer></script>
+</body></html>
